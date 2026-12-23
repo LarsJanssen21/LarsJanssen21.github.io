@@ -6,8 +6,43 @@
 # Both are optional — omit a line entirely if it doesn't apply.
 # ------------------------------------------------------------------
 
+
+# - title: "Merchant of Manala"
+#   slug: merchant-manala
+#   status: 
+#   description: >
+#     A game about being the merchant. A strategic adventure game where inventory management is as much of a challenge.
+#   image: /Images/BlightspireCover.jpg
+#   contributions: [Gameplay systems, Editor tooling]
+#   team: Varying on contributions
+#   duration: Ongoing
+#   tags: [Team project, Custom Engine, Interacting GPU particles]
+#   link:
+
+####################
+# Ongoing projects #
+####################
+
+- title: "Blightspire Engine"
+  slug: blightspire-engine
+  status: ongoing
+  description: >
+    A continued effort of the initial student development team to work on the engine. My current project is implementing GPU driven particles, heavily inspired by Naughty Dog's approach in the Last of Us Part 2
+  image: /Images/BlightspireCover.jpg
+  contributions: [Solidifying architecture, GPU particles]
+  team: Varying on contributions
+  duration: Ongoing
+  tags: [Team project, Custom Engine, Interacting GPU particles]
+  link:
+  repo: https://github.com/santiberna/BlightspireEngine/tree/main
+
+###################
+# Legacy projects #
+###################
+
 - title: "BLE for Unreal"
   slug: unreal-ble
+  status: legacy
   description: >
     For an individual project I created a plugin for Unreal Engine to interact with BLE (Bluetooth Low Energy) devices.
     Leveraging threads and static blueprint analysis throughout.
@@ -20,6 +55,7 @@
   date: October 2026
 
 - title: "Suck It Up!"
+  status: legacy
   slug: suck-it-up
   description: >
     Suck It Up! is an action game made in Unreal Engine. Your goal is to clear a planet from an alien critter manifestation
@@ -32,6 +68,7 @@
 
 - title: "Blightspire"
   slug: blightspire
+  status: legacy
   description: >
     A Boomer shooter built on a custom engine deployed on Steam as part of a six month third year project.
   image: /Images/BlightspireCover.jpg
@@ -45,6 +82,7 @@
 
 - title: "Blossom"
   slug: blossom
+  status: legacy
   description: >
     A game about a bee that has to restore nature to it's equilibrium
   image: /Images/BlossomCover.png
@@ -57,6 +95,7 @@
 
 - title: "Indirect lighting through probes"
   slug: probe-ibl-pipeline
+  status: legacy
   description: >
     An indirect lighting scheme using statically baked probes as part of a year 2 specialization project.
     Implemented on a PS5.
@@ -71,6 +110,7 @@
 
 - title: "2D GPU Accelerated-Raytracing"
   slug: 2d-gpu-raytracing
+  status: legacy
   description: >
     A year 1 project, The assignment was a 2D CPU Raytracer. I extended the project to accelarate 
     results by using a custom BVH on the GPU through compute work. 
@@ -84,6 +124,7 @@
 
 - title: "3D RTS"
   slug: 3d-rts
+  status: legacy
   description: >
     A year 1 project that had us extending a 2D RTS game to 3D on a Raspberry pi. 
     I wanted to challenge myself by creating a cross platform application for the first time: Linux and Windows

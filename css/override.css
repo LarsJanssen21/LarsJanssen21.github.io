@@ -125,6 +125,7 @@ mjx-container {
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.5em;
   margin-top: 1.5em;
+  margin-bottom: 1.5em;
 }
 
 .project-card {
@@ -211,6 +212,52 @@ mjx-container {
 
 .project-card-writeups a {
   font-size: 0.9em;
+}
+
+/* Ongoing projects: full-row card, media left, text right */
+.project-card--ongoing {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "media title"
+    "media body";
+}
+
+.project-card--ongoing .project-card-title { grid-area: title; }
+.project-card--ongoing .project-card-body  { grid-area: body; }
+
+.project-card--ongoing .project-card-image {
+  grid-area: media;
+  height: 100%;
+  min-height: 240px;
+}
+
+.project-status {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5em;
+  font-size: 0.6em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.15em 0.7em;
+  border-radius: 999px;
+  background: #2e7d32;
+  color: #fff;
+}
+
+/* On narrow screens, stack it like a normal card */
+@media (max-width: 640px) {
+  .project-card--ongoing {
+    display: flex;
+    flex-direction: column;
+  }
+  .project-card--ongoing .project-card-image {
+    height: 160px;
+    min-height: 0;
+  }
 }
 
 /* Articles page */
