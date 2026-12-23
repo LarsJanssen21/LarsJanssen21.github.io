@@ -43,7 +43,7 @@
         Inspired by the GPU driven particle pipeline in the Last of Us part 2. I'm implementing a largely GPU driven particle pipeline. Development started recently:
         The current implementation samples the depth buffer to determine quad spawn locations
     - title: Solidifying architecture
-      image: /Images/SolidifyingArchitecture.png
+      image: /Images/SolidifyingArchitecture.PNG
       description: >
         The relatively short scope of the project (8 months) has left the engine with some artifacts. Throughout the continued development improvements are made where necessary.
         I'll list a few: Separating engine and application runtime, viewport and window resizing...
