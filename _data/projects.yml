@@ -27,14 +27,26 @@
   slug: blightspire-engine
   status: ongoing
   description: >
-    A continued effort of the initial student development team to work on the engine. My current project is implementing GPU driven particles, heavily inspired by Naughty Dog's approach in the Last of Us Part 2
+    A continued effort of the initial student development team to work on the engine. My current project is implementing GPU driven particles, 
+    heavily inspired by Naughty Dog's approach in the Last of Us Part 2
   image: /Images/BlightspireCover.jpg
-  contributions: [Solidifying architecture, GPU particles]
-  team: Varying on contributions
-  duration: Ongoing
-  tags: [Team project, Custom Engine, Interacting GPU particles]
+  # team: Varying on contributions
+  # duration: Ongoing
+  tags: [Team project, Custom Engine, GPU driven particles]
   link:
   repo: https://github.com/santiberna/BlightspireEngine/tree/main
+  contributions: [Solidifying architecture, GPU particles]
+  contribution_details:
+    - title: GPU driven particles
+      video: /Images/GPU_Particles.mp4
+      description: >
+        Inspired by the GPU driven particle pipeline in the Last of Us part 2. I'm implementing a largely GPU driven particle pipeline. Development started recently:
+        The current implementation samples the depth buffer to determine quad spawn locations
+    - title: Solidifying architecture
+      image: /Images/SolidifyingArchitecture.png
+      description: >
+        The relatively short scope of the project (8 months) has left the engine with some artifacts. Throughout the continued development improvements are made where necessary.
+        I'll list a few: Separating engine and application runtime, viewport and window resizing...
 
 ###################
 # Legacy projects #
@@ -53,6 +65,7 @@
   tags: [Unreal Engine, OS APIs, Multithreading, BLE Protocol]
   repo: https://github.com/LarsJanssen21/BLEForUnreal.git
   date: October 2026
+
 
 - title: "Suck It Up!"
   status: legacy

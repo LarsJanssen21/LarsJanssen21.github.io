@@ -214,38 +214,117 @@ mjx-container {
   font-size: 0.9em;
 }
 
-/* Ongoing projects: full-row card, media left, text right */
+/* ---------- Ongoing (full-row) card ---------- */
 .project-card--ongoing {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto 1fr auto;
   grid-template-areas:
     "media title"
-    "media body";
+    "media body"
+    "more  more";
 }
 
-.project-card--ongoing .project-card-title { grid-area: title; }
+.project-card--ongoing .project-card-title { grid-area: title; padding-top: 1.2em; }
 .project-card--ongoing .project-card-body  { grid-area: body; }
+.project-card--ongoing .project-card-more  { grid-area: more; }
 
 .project-card--ongoing .project-card-image {
   grid-area: media;
   height: 100%;
-  min-height: 240px;
+  min-height: 260px;
 }
 
-.project-status {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 0.5em;
-  font-size: 0.6em;
+/* ---------- Expandable contribution panel ---------- */
+.project-card-more {
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.project-card-more summary {
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.55em 1.2em;
+  font-size: 0.85em;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.15em 0.7em;
-  border-radius: 999px;
-  background: #2e7d32;
-  color: #fff;
+  transition: background 0.15s ease;
+}
+
+.project-card-more summary:hover { background: rgba(0, 0, 0, 0.04); }
+.project-card-more summary::-webkit-details-marker { display: none; }
+
+.project-card-more summary::after {
+  content: "▾";
+  opacity: 0.6;
+  transition: transform 0.15s ease;
+}
+
+.project-card-more[open] summary::after { transform: rotate(180deg); }
+
+.project-card-more .more-label-open { display: none; }
+.project-card-more[open] .more-label-open { display: inline; }
+.project-card-more[open] .more-label-closed { display: none; }
+
+.contribution-list {
+  background: #e8e8e8;
+  padding: 2em 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2em;
+}
+
+.contribution {
+  display: flex;
+  gap: 1.3em;
+  align-items: flex-start;
+}
+
+.contribution-image {
+  flex: 0 0 150px;
+  width: 150px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: left;
+  display: block;
+  border-radius: 8px;
+}
+
+.contribution-text { flex: 1; min-width: 0; }
+
+.contribution-title {
+  margin: 0 0 0.4em;
+  font-size: 1.15em;
+}
+
+.contribution-text p {
+  margin: 0;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+/* ---------- Narrow screens ---------- */
+@media (max-width: 640px) {
+  .project-card--ongoing {
+    display: flex;
+    flex-direction: column;
+  }
+  .project-card--ongoing .project-card-image {
+    height: 180px;
+    min-height: 0;
+  }
+  .contribution {
+    flex-direction: column;
+  }
+  .contribution-image {
+    width: 100%;
+    flex-basis: auto;
+    aspect-ratio: 16 / 9;
+  }
 }
 
 /* On narrow screens, stack it like a normal card */

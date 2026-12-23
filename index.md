@@ -20,6 +20,28 @@ permalink: /
   </div>
 </section>
 
+{% assign ongoing_projects = site.data.projects | where: "status", "ongoing" %}
+{% assign legacy_projects = site.data.projects | where_exp: "p", "p.status != 'ongoing'" %}
+
+{% if ongoing_projects.size > 0 %}
+## Ongoing projects
+
+<div class="project-grid">
+  {% for project in ongoing_projects %}
+    {% include project-card.html %}
+  {% endfor %}
+</div>
+{% endif %}
+
+## Legacy projects
+
+<div class="project-grid">
+  {% for project in legacy_projects %}
+    {% include project-card.html %}
+  {% endfor %}
+</div>
+
+<!--
 ## Ongoing projects
 
 <div class="project-grid">
@@ -142,3 +164,4 @@ permalink: /
   {% endif %}
   {% endfor %}
 </div>
+-->
