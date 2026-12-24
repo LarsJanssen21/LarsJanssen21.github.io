@@ -62,7 +62,7 @@
   contributions: [Solidifying architecture, GPU particles]
   contribution_details:
     - title: GPU driven particles
-      video: /Images/GPU_Particles.mp4
+      video: /Images/GPUDrivenParticles/DepthSampledParticles.mp4
       align: center
       description: >
         Inspired by the GPU driven particle pipeline in the Last of Us part 2. I'm implementing a largely GPU driven particle pipeline. Development started recently:
