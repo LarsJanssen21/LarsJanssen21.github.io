@@ -68,7 +68,7 @@
         <img src="{{ item.image | relative_url }}" alt="{{ item.title }}" class="contribution-image" loading="lazy" style="object-position: {{ item.align | default: 'left' }};">
         {% endif %}
         {% if item.video %}
-        <video class="contribution-image" style="object-position: {{ item.align | default: 'left' }};" muted autoplay loop>
+        <video class="contribution-image" style="object-position: {{ item.align | default: 'left' }};" muted autoplay loop playsinline>
           <source src="{{ item.video | relative_url }}" alt="{{ item.title }}"  />
         </video>
         {% endif %}
