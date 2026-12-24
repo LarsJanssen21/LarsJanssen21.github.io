@@ -32,7 +32,7 @@
         Limitations in information accessibility (e.g. no access to developer forums and limited documentation) forced me to define a lot of the development without clear guidance
         on how to implement the solution. By taking the initiative at internal support groups the knowledge off the PS5 APIs within the academy was broadend
     - title: Leveraging signal encoding for lowering bandwidth
-      image: /Images/ProbeBakes/IBL_SH_Probes.png
+      image: /Images/ProbeBakes/IBL_SH_Probes.PNG
       align: center
       description: >
         Large part of this system was about lowering the bandwidth needed to implement the solution. Guided by research papers and established principles within the industry
