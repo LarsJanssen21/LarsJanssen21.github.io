@@ -299,6 +299,7 @@ mjx-container {
 .contribution-title {
   margin: 0 0 0.4em;
   font-size: 1.15em;
+  font-weight: bold;
 }
 
 .contribution-text p {

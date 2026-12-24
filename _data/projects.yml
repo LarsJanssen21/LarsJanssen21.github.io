@@ -6,22 +6,45 @@
 # Both are optional — omit a line entirely if it doesn't apply.
 # ------------------------------------------------------------------
 
+#####################
+# Higlight projects #
+#####################
 
-# - title: "Merchant of Manala"
-#   slug: merchant-manala
-#   status: 
-#   description: >
-#     A game about being the merchant. A strategic adventure game where inventory management is as much of a challenge.
-#   image: /Images/BlightspireCover.jpg
-#   contributions: [Gameplay systems, Editor tooling]
-#   team: Varying on contributions
-#   duration: Ongoing
-#   tags: [Team project, Custom Engine, Interacting GPU particles]
-#   link:
+- title: "Indirect lighting through probes"
+  slug: probe-ibl-pipeline
+  status: ongoing
+  description: >
+    An indirect lighting scheme using statically baked probes as part of a year 2 specialization project.
+    Implemented on a PS5 built on a custom IBL PBR implementation.
+  image: /Images/ExposureCorrectedScene.png
+  contributions: [PS5 Graphics API, Static irradiance integration pipeline]
+  team: Solo
+  duration: 4 months
+  tags: [Graphics, Rendering, PS5]
+  link:
+  code_note: Code not available (NDA)
+  date: January 2024
+  contribution_details:
+    - title: Self-guided development on novel platform
+      image: /Images/ProbeBakes/DistributedProbes-cropped.gif
+      align: center
+      description: >
+        Limitations in information accessibility (e.g. no access to developer forums and limited documentation) forced me to define a lot of the development without clear guidance
+        on how to implement the solution. By taking the initiative at internal support groups the knowledge off the PS5 APIs within the academy was broadend
+    - title: Leveraging signal encoding for lowering bandwidth
+      image: /Images/ProbeBakes/IBL_SH_Probes.png
+      align: center
+      description: >
+        Large part of this system was about lowering the bandwidth needed to implement the solution. Guided by research papers and established principles within the industry
+        spherical harmonics were chosen as the solution. Due to lack of a ray tracing capabilities within the existing engine the probes were baked to cubemaps first before being processed to
+        SH representation, essentially decreasing the memory footprint of a single probe to 9 float3s (27 bytes)
+    - title: Theory to practical implementation
+      image: /Images/ProbeBakes/TheoryToPractice.png
+      description: >
+        Self-led development, identifying unknowns and gaps in knowledge. Translating theory (research papers and mathematics) to practical implementations.
+        Finishing off the project by writing an <a href="#">article</a> documenting findings and practical implementation tips to help others make informed decisions
+        when implementing a similar solution themselves
 
-####################
-# Ongoing projects #
-####################
 
 - title: "Blightspire Engine"
   slug: blightspire-engine
@@ -35,22 +58,42 @@
   tags: [Team project, Custom Engine, GPU driven particles]
   link:
   repo: https://github.com/santiberna/BlightspireEngine/tree/main
+  date: November 2025 - ongoing
   contributions: [Solidifying architecture, GPU particles]
   contribution_details:
     - title: GPU driven particles
       video: /Images/GPU_Particles.mp4
+      align: center
       description: >
         Inspired by the GPU driven particle pipeline in the Last of Us part 2. I'm implementing a largely GPU driven particle pipeline. Development started recently:
-        The current implementation samples the depth buffer to determine quad spawn locations
+        The current implementation samples the depth buffer to determine quad spawn locations. Keeping performance in mind from the outset by leveraging <b>wave intrinsics</b> 
+        for faster shader execution and ensuring high SM occupancy and wave utilization by avoiding expensive branching
     - title: Solidifying architecture
       image: /Images/SolidifyingArchitecture.PNG
       description: >
         The relatively short scope of the project (8 months) has left the engine with some artifacts. Throughout the continued development improvements are made where necessary.
-        I'll list a few: Separating engine and application runtime, viewport and window resizing...
+        I'll list a few: <b>Separating engine and application runtime</b>, <b>viewport and window resizing...</b>
+    # - title: Editor generalization
+    #   image: 
+    #   description: >
+    #     The engine split not clearly being defined can also be observed through the editor functionality. All editor functionality is implemented with the game Blightspire in mind
+    #      <b>Hello</b>
 
 ###################
 # Legacy projects #
 ###################
+
+# - title: "Merchant of Manala"
+#   slug: merchant-manala
+#   status: 
+#   description: >
+#     A game about being the merchant. A strategic adventure game where inventory management is as much of a challenge.
+#   image: /Images/BlightspireCover.jpg
+#   contributions: [Gameplay systems, Editor tooling]
+#   team: 24 people
+#   duration: Ongoing
+#   tags: [Team project, Unreal Engine, Pre-production]
+#   link:
 
 - title: "BLE for Unreal"
   slug: unreal-ble
@@ -79,7 +122,7 @@
   tags: [Single-player game, Team project, Unreal Engine]
   date: July 2026
 
-- title: "Blightspire"
+- title: "Blightspire (Original Game)"
   slug: blightspire
   status: legacy
   description: >
@@ -105,21 +148,6 @@
   tags: [Single-player game, Team project, Custom Engine]
   link:
   date: July 2024
-
-- title: "Indirect lighting through probes"
-  slug: probe-ibl-pipeline
-  status: legacy
-  description: >
-    An indirect lighting scheme using statically baked probes as part of a year 2 specialization project.
-    Implemented on a PS5.
-  image: /Images/ExposureCorrectedScene.png
-  contributions: [PS5 Graphics API, Static irradiance integration pipeline]
-  team: Solo
-  duration: 2 months
-  tags: [Graphics, Rendering, PS5]
-  link:
-  code_note: Code not available (NDA)
-  date: January 2024
 
 - title: "2D GPU Accelerated-Raytracing"
   slug: 2d-gpu-raytracing

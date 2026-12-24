@@ -18,7 +18,9 @@
     </div>
     {% endif %}
     <p>{{ project.description }}</p>
+    {%if project.duration %}
     <p><b>Duration: </b>{{ project.duration }}</p>
+    {% endif %}
     {% if project.contributions %}
     <p>
       <b>Contributions: </b>
@@ -63,10 +65,10 @@
       {% for item in project.contribution_details %}
       <div class="contribution">
         {% if item.image %}
-        <img src="{{ item.image | relative_url }}" alt="{{ item.title }}" class="contribution-image" loading="lazy">
+        <img src="{{ item.image | relative_url }}" alt="{{ item.title }}" class="contribution-image" loading="lazy" style="object-position: {{ item.align | default: 'left' }};">
         {% endif %}
         {% if item.video %}
-        <video class="contribution-image" muted autoplay loop>
+        <video class="contribution-image" style="object-position: {{ item.align | default: 'left' }};" muted autoplay loop>
           <source src="{{ item.video | relative_url }}" alt="{{ item.title }}"  />
         </video>
         {% endif %}
