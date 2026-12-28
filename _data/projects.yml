@@ -26,7 +26,7 @@
   date: January 2024
   contribution_details:
     - title: Self-guided development on novel platform
-      image: /Images/ProbeBakes/DistributedProbes-cropped.gif
+      video: /Images/ProbeBakes/DistributedProbes-cropped.mp4
       align: center
       description: >
         Limitations in information accessibility (e.g. no access to developer forums and limited documentation) forced me to define a lot of the development without clear guidance
@@ -42,7 +42,7 @@
       image: /Images/ProbeBakes/TheoryToPractice.png
       description: >
         Self-led development, identifying unknowns and gaps in knowledge. Translating theory (research papers and mathematics) to practical implementations.
-        Finishing off the project by writing an <a href="#">article</a> documenting findings and practical implementation tips to help others make informed decisions
+        Finishing off the project by writing an <a href="/2024/01/23/ProbeIndirectIllumination.html">article</a> documenting findings and practical implementation tips to help others make informed decisions
         when implementing a similar solution themselves
 
 
