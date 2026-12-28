@@ -30,6 +30,7 @@ tags: [Graphics, Rendering, PS5]
 	- [Rendering](#rendering)
 	- [Taking this a step further](#taking-this-a-step-further)
 - [Exposure correction explanation](#exposure-correction-explanation)
+- [Model credits](#model-credits)
 - [Sources](#sources)
 
 ## Introduction
@@ -278,6 +279,15 @@ To be totally transparent about the cover image of this article. The given time 
 |High exposure	|	Low exposure	|
 |---|---|
 |![](/Images/HighExposure.png)	| ![](/Images/LowExposure.png)	|
+
+## <a id="model-credits"></a>Model credits
+
+Model used is the [WW2 Cityscene - Carentan inspired](https://sketchfab.com/3d-models/ww2-cityscene-carentan-inspired-639dc3d330a940a2b9d7f40542eabdf3)
+
+**License:**<br>
+*WW2 Cityscene - Carentan inspired" (https://sketchfab.com/3d-models/ww2-cityscene-carentan-inspired-639dc3d330a940a2b9d7f40542eabdf3) by SilkevdSmissen (https://sketchfab.com/SilkevdSmissen) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)*
+
+
 
 ## Sources
 [1] <a id="source1" /> [Naughty Dog at siggraph 2020](https://www.naughtydog.com/blog/naughty_dog_at_siggraph_2020) 
