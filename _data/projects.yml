@@ -149,12 +149,12 @@
   link:
   date: July 2024
 
-- title: "2D GPU Accelerated-Raytracing"
+- title: "2D GPU Software-Raytracing"
   slug: 2d-gpu-raytracing
   status: legacy
   description: >
     A year 1 project, The assignment was a 2D CPU Raytracer. I extended the project to accelarate 
-    results by using a custom BVH on the GPU through compute work. 
+    results by using a custom BVH on the GPU through compute work. Implementing area lights for soft shadows with temporal denoising
   image: /Images/2DRayTracerCover.png
   contributions: [GPU, Custom BVH, Vulkan, Temporal Anti-Aliasing]
   team: Solo

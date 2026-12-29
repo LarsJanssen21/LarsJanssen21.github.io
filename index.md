@@ -12,14 +12,18 @@ permalink: /
     <p>
       I'm Lars, a Creative Media and Game Technologies student at
       Breda University of Applied Sciences (BUas), with a strong background in
-      graphics programming. Recent project demands allowed me to explore a bunch of different things in and around game development.
+      graphics programming. Recent project demands allowed me to widen my experience in and around game development.
       I write about what interests me in technology on here. Whether that's graphics and
-      rendering work or anything else I do along the way. You can find those posts on the
-      <a href="{{ '/archive.html' | relative_url }}">Articles</a> page.
+      rendering work or anything else I do along the way. You can find those posts on the <a href="{{ '/archive.html' | relative_url }}">Articles</a> page.
     </p>
   </div>
 </section>
 
+<div class="resume-cta">
+  <a href="{{ '/files/Janssen_Lars_Technical_Resume.pdf' | relative_url }}" class="resume-button" target="_blank" rel="noopener">
+    View my resume
+  </a>
+</div>
 {% assign ongoing_projects = site.data.projects | where: "status", "ongoing" %}
 {% assign legacy_projects = site.data.projects | where_exp: "p", "p.status != 'ongoing'" %}
 

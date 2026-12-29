@@ -119,6 +119,22 @@ mjx-container {
   min-width: 260px;
 }
 
+@media (max-width: 600px) {
+  .about {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-text {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .about img {
+    width: 70%;
+  }
+}
+
 /* Project grid */
 .project-grid {
   display: grid;
@@ -363,4 +379,27 @@ mjx-container {
 
 .article-tags {
   margin-top: 0.3em;
+}
+
+/* Resume button under the about section */
+.resume-cta {
+  text-align: center;
+  margin: 1em 0 2.5em;   /* pulls it a bit closer to the about section */
+}
+
+.resume-button {
+  display: inline-block;
+  padding: 0.6em 1.8em;
+  border-radius: 999px;
+  border: 2px solid;
+  border-color:#000000;
+  color: #000000 !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.resume-button:hover {
+  background: #e4e4e4;
+  transform: translateY(-1px);
 }
